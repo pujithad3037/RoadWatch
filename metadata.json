@@ -1,0 +1,6 @@
+{
+  "name": "RoadWatch",
+  "description": "AI-Powered Smart Road Damage Reporting and Community Repair Tracking System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
